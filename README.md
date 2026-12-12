@@ -27,8 +27,8 @@
 
 I am an undergraduate student majoring in **Automation** at **China University of Geosciences (Wuhan)**. My work bridges **computer vision** and **embedded robotics**—from multimodal RGB-T / few-shot thermal object detection models to real-time vision deployment on embedded Linux and robotic platforms.
 
-- **Research Interests**: Infrared & RGB-T Multimodal Object Detection · Vision-Language / Few-Shot Detection · Embedded Perception & Robotics
-- **Engineering Focus**: Deep Learning (`PyTorch`, `OpenCV`) · Embedded Linux & Cross-Compilation (`LoongArch`, `C/C++`, `CMake`) · Desktop & Robotic Systems (`Qt6`, `ROS2`)
+- **Research Interests**: Infrared & RGB-T Multimodal Object Detection · Weak Magnetic Anomaly Low-Rank Recovery · Vision-Language / Few-Shot Detection · Embedded Perception & Robotics
+- **Engineering Focus**: Deep Learning (`PyTorch`, `OpenCV`) · Signal & Matrix Recovery (`MATLAB`, `SVD / SLR-SVD / FL-BSVD`) · Embedded Linux & Robotics (`LoongArch`, `C/C++`, `ROS2`, `CMake`)
 - **Open to**: Research collaborations, graduate studies (Master's / Ph.D.), and Computer Vision / Robotics engineering opportunities
 
 ---
@@ -40,7 +40,7 @@ I am an undergraduate student majoring in **Automation** at **China University o
 | **CV / VLM** | [**Grounding-DINO (FLIR)**](https://github.com/Chansir00/Grounding-DINO) | Text-description-enhanced Grounding-DINO fine-tuning for few-shot (10-shot) infrared FLIR object detection with multi-prompt adaptation. | `Python` `PyTorch` `Vision-Language` `Thermal` |
 | **CV / RGB-T** | [**ATMFNet**](https://github.com/Chansir00/ATMFNet) | Asymmetric Transformer-based Multimodal Fusion Network for RGB-T object detection built upon an enhanced YOLOv11 architecture. | `Python` `PyTorch` `Transformer` `YOLOv11` |
 | **Embedded** | [**SmartCar (Loongson 2K0300)**](https://github.com/Chansir00/smartcar) | 2025 National University Students Intelligent Car Race (Loongson光电组): custom Linux kernel compilation, LoongArch OpenCV cross-compilation, and embedded control. | `C/C++` `CMake` `Linux` `OpenCV` |
-| **Desktop / GUI** | [**Qt6_drawapp**](https://github.com/Chansir00/Qt6_drawapp) | Interactive vector drawing application built on `QGraphicsView` & QSS with multi-selection, geometric transforms, grouping, undo/redo, and file serialization. | `C++` `Qt6` `CMake` `QSS` |
+| **Signal / Thesis** | **MAD** *(Private)* | B.Eng. thesis on low-rank recovery for weak magnetic anomaly signals via time-frequency-space constraints (`SVD`, `SLR-SVD`, `FL-BSVD`). | `MATLAB` `SVD` `Low-Rank` |
 | **Robotics** | [**2024robotcup**](https://github.com/Chansir00/2024robotcup) & [**CRAIC 2025**](https://github.com/Chansir00/CRAIC2025-TEAM-SLF0D53N) | Robotic perception and competition software stacks for RoboCup 2024 and the China Robotics and Artificial Intelligence Competition (CRAIC 2025). | `Python` `C++` `ROS2` `CMake` |
 | **Flight Control** | [**flight_2024**](https://github.com/Chansir00/flight_2024) | Embedded flight control firmware and mission software developed for UAV competition tasks. | `C` `Embedded` `Makefile` |
 
@@ -50,7 +50,7 @@ I am an undergraduate student majoring in **Automation** at **China University o
 
 - **AI & Computer Vision**: `PyTorch` · `OpenCV` · `Grounding-DINO` · `YOLO` · `RGB-T / Infrared Detection` · `Multimodal Fusion`
 - **Robotics & Embedded**: `C` · `C++` · `ROS2` · `Embedded Linux` · `LoongArch (2K0300)` · `Cross-Compilation` · `Makefile / CMake`
-- **Software & Tooling**: `Python` · `Qt6` · `Git` · `Docker` · `Shell` · `HTML / CSS`
+- **Signal & Tooling**: `MATLAB` · `Python` · `Low-Rank Recovery` · `Git` · `Docker` · `Shell`
 
 ---
 
